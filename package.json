@@ -1,0 +1,25 @@
+{
+  "name": "codebypunia-portfolio",
+  "version": "1.0.0",
+  "description": "CodeByPunia - Professional Web Developer Portfolio",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "web-developer",
+    "codebypunia"
+  ],
+  "author": "CodeByPunia",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "nodemailer": "^6.9.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

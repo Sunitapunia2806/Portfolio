@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeByPunia - Web Developer Portfolio</title>
+  <link rel="stylesheet" href="task1.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container header-content">
+      <div class="logo-section">
+        <h1 class="site-title">CodeByPunia</h1>
+        <p class="tagline">Full Stack Web Developer</p>
+      </div>
+
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" aria-label="Toggle dark/light theme" id="themeToggle">
+        🌙
+      </button>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <div class="hero-kicker">Welcome to my portfolio</div>
+          <h2>Transforming Ideas into Beautiful Web Experiences</h2>
+          <p>
+            I'm a passionate web developer specializing in creating responsive, user-centric websites and web applications. With expertise in modern web technologies, I bring designs to life with clean, efficient code.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-highlight">
+          <h3>🚀 What I Do</h3>
+          <ul>
+            <li>✨ Responsive Web Design</li>
+            <li>⚡ Frontend Development</li>
+            <li>🎨 UI/UX Implementation</li>
+            <li>💻 Full Stack Solutions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills section -->
+    <section class="skills-section">
+      <div class="container">
+        <h2>My Expertise</h2>
+        <p class="section-subtitle">Technologies and skills I work with</p>
+        <div class="card-row">
+          <article class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h3>Frontend Technologies</h3>
+            <p>
+              HTML5, CSS3, JavaScript, Responsive Design, Flexbox, CSS Grid, Bootstrap, Tailwind CSS
+            </p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon">🎨</div>
+            <h3>UI/UX Design</h3>
+            <p>
+              User-Centered Design, Wireframing, Prototyping, Visual Design, Accessibility (WCAG), Design Systems
+            </p>
+          </article>
+          <article class="skill-card">
+            <div class="skill-icon">⚙️</div>
+            <h3>Backend & Tools</h3>
+            <p>
+              Node.js, Express, MongoDB, MySQL, Git, APIs, RESTful Architecture, Web Performance Optimization
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        <p class="section-subtitle">A selection of my recent work</p>
+        
+        <div class="projects-grid">
+          <!-- Project 1: Study Planner -->
+          <article class="project-card featured-project">
+            <div class="project-image placeholder-image study-planner-image">
+              <span>📚 Study Planner</span>
+            </div>
+            <div class="project-content">
+              <div class="project-badge">Featured</div>
+              <h3>Study Planner</h3>
+              <p>
+                A comprehensive web-based productivity application designed to help students master their study routine. Features include intelligent task management, smart scheduling, built-in timers, note-taking, and focus enhancement tools to boost productivity and time management.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="https://github.com/Sunitapunia2806/Study-_planner" target="_blank" class="project-link">View on GitHub →</a>
+            </div>
+          </article>
+
+          <!-- Project 2: E-Commerce Website -->
+          <article class="project-card">
+            <div class="project-image placeholder-image ecommerce-image">
+              <span>🛍️ E-Commerce</span>
+            </div>
+            <div class="project-content">
+              <h3>E-Commerce Website</h3>
+              <p>
+                A full-featured e-commerce platform showcasing a diverse product catalog. Explore accessories, clothing, electronics, and more with an intuitive shopping interface, product filtering, and smooth user experience for seamless shopping.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <a href="https://github.com/Sunitapunia2806/E-Commerce" target="_blank" class="project-link">View on GitHub →</a>
+            </div>
+          </article>
+
+          <!-- Project 3: Face Recognition -->
+          <article class="project-card">
+            <div class="project-image placeholder-image face-rec-image">
+              <span>👤 Face Recognition</span>
+            </div>
+            <div class="project-content">
+              <h3>Face Recognition System</h3>
+              <p>
+                An intelligent computer vision application that captures photos and identifies individuals using advanced face recognition algorithms. Demonstrates the power of AI in security and identification applications.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">OpenCV</span>
+                <span class="tech-tag">Deep Learning</span>
+              </div>
+              <a href="https://github.com/Sunitapunia2806/face_recogination" target="_blank" class="project-link">View on GitHub →</a>
+            </div>
+          </article>
+
+          <!-- Project 4: Project Scheduler -->
+          <article class="project-card">
+            <div class="project-image placeholder-image scheduler-image">
+              <span>⏱️ Project Scheduler</span>
+            </div>
+            <div class="project-content">
+              <h3>Project Scheduler & Time Management</h3>
+              <p>
+                An advanced project management system that efficiently manages projects, tasks, and time allocation while optimizing for minimum cost. Ideal for teams seeking streamlined workflow and resource optimization.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Project Management</span>
+                <span class="tech-tag">Task Scheduling</span>
+                <span class="tech-tag">Resource Optimization</span>
+              </div>
+              <a href="https://github.com/Sunitapunia2806/daa_new_project" target="_blank" class="project-link">View on GitHub →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+      <div class="container">
+        <h2>Ready to Start Your Project?</h2>
+        <p>Let's collaborate and create something amazing together</p>
+        <a href="contact.html" class="btn btn-primary">Contact Me Today</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Scroll to top button -->
+  <button class="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-info">
+        <h3>CodeByPunia</h3>
+        <p>Web Developer | Creating digital solutions</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/sunita-punia-bb2ab0304" target="_blank">LinkedIn</a>
+        <a href="https://github.com/Sunitapunia2806" target="_blank">GitHub</a>
+      </div>
+      <p class="copyright">&copy; <span class="js-year"></span> CodeByPunia. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="task1.js"></script>
+</body>
+</html>
+
+
+
